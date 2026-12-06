@@ -103,7 +103,7 @@ My engineering priorities are clean, consistent interface design, lightweight an
 I welcome enquiries about Android development, open-source collaboration and education technology.
 
 - Portfolio: [trebronwayne.github.io](https://trebronwayne.github.io/)
-- Email: [your-email@example.com](mailto:your-email@example.com)
+- Email: [trebronwayne@gmail.com ](mailto:trebronwayne@gmail.com )
 
 <div align="center">
 
