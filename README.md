@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A84FF,100:5B2EFF&height=200&section=header&text=Your+Name&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Android+Developer+%7C+Open-Source+Engineer&descSize=18&descAlignY=60" alt="Header banner" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A84FF,100:5B2EFF&height=200&section=header&text=Lamn+Nobert&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Android+Developer+%7C+Open-Source+Engineer&descSize=18&descAlignY=60" alt="Header banner" width="100%"/>
 
 <a href="https://trebronwayne.github.io/">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1200&color=0A84FF&center=true&vCenter=true&width=720&lines=Android+Application+Development;Kotlin+%7C+Jetpack+Compose;Open-Source+Software+and+Education+Technology;Based+in+Uganda" alt="Typing animation"/>
